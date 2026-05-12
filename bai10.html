@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Admin Dashboard</title>
+  </head>
+
+  <body class="bg-gray-100">
+    <div class="flex min-h-screen">
+      // SIDEBAR
+      <aside class="hidden md:flex w-64 bg-slate-950 text-white flex-col p-5">
+        <h1 class="text-2xl font-bold mb-8">TechGadget Admin</h1>
+
+        <nav class="flex flex-col gap-2">
+          <a href="#" class="bg-blue-600 px-4 py-3 rounded-xl font-medium">
+            Tổng quan
+          </a>
+
+          <a
+            href="#"
+            class="px-4 py-3 rounded-xl hover:bg-slate-800 duration-300"
+          >
+            Đơn hàng
+          </a>
+
+          <a
+            href="#"
+            class="px-4 py-3 rounded-xl hover:bg-slate-800 duration-300"
+          >
+            Sản phẩm
+          </a>
+
+          <a
+            href="#"
+            class="px-4 py-3 rounded-xl hover:bg-slate-800 duration-300"
+          >
+            Khách hàng
+          </a>
+        </nav>
+      </aside>
+
+      <main class="flex-1 p-5 md:p-8">
+        <input
+          type="text"
+          placeholder="Tìm kiếm mã đơn hàng, sản phẩm..."
+          class="w-full md:w-96 border border-gray-300 rounded-xl px-4 py-3 outline-none focus:border-blue-500 mb-8"
+        />
+
+        <h2 class="text-3xl font-bold text-slate-800 mb-6">
+          Tổng quan hệ thống
+        </h2>
+
+        // STATS
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+          // CARD
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-gray-500 mb-2">Tổng doanh thu</p>
+
+            <h3 class="text-3xl font-bold">125.000.000 đ</h3>
+          </div>
+
+          // CARD
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-gray-500 mb-2">Đơn hàng mới</p>
+
+            <h3 class="text-3xl font-bold">342</h3>
+          </div>
+
+          // CARD
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-gray-500 mb-2">Khách hàng truy cập</p>
+
+            <h3 class="text-3xl font-bold">1,204</h3>
+          </div>
+
+          // CARD
+          <div class="bg-white rounded-2xl p-6 shadow-sm">
+            <p class="text-gray-500 mb-2">Tỉ lệ chuyển đổi</p>
+
+            <h3 class="text-3xl font-bold">4.5%</h3>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
